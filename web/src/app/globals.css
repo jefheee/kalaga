@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --bg-canvas: #0E0D11;
+  --bg-surface: #16151B;
+  --bg-elevated: #1F1D26;
+  --bg-hover: #272430;
+  --border-hairline: #2C2936;
+  --border-strong: #3E3A4D;
+  --text-primary: #F4F3F7;
+  --text-secondary: #A6A3B0;
+  --text-muted: #706D7A;
+  --accent-coral: #F45B69;
+  --accent-coral-hover: #FF6E7B;
+  --status-amber: #F59E0B;
+  --status-emerald: #22C55E;
+  --status-sky: #38BDF8;
+  accent-color: #F45B69;
+  scrollbar-color: #3E3A4D #16151B;
+}
+
+@supports not (scrollbar-color: auto) {
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #3E3A4D;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #16151B;
+  }
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display), var(--font-sans), sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Native <dialog> top-layer scroll containment per Modern Web Guidance */
+dialog:modal {
+  overscroll-behavior: contain;
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  border-radius: 0.75rem;
+  padding: 0;
+  max-width: min(92vw, 38rem);
+  width: 100%;
+  margin: auto;
+}
+
+dialog::backdrop {
+  background: rgba(8, 7, 11, 0.78);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Form validity only after user interaction */
+input:not([type="range"]):user-invalid,
+textarea:user-invalid,
+select:user-invalid {
+  border-color: var(--accent-coral);
+}
+
+/* Spoiler Curtain blur utility */
+.spoiler-blurred {
+  filter: blur(6px);
+  transition: filter 150ms ease;
+}
+.spoiler-blurred:hover,
+.spoiler-blurred:focus-within {
+  filter: blur(0px);
+}

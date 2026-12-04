@@ -1,0 +1,55 @@
+# Dependencies & build outputs
+node_modules/
+.pnp/
+.pnp.js
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+
+# Logs & OS artifacts
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Vercel & local caches
+.vercel/
+.vision-cache.json
+.turbo/
+
+# Proprietary GTA VI dump binaries & extracts (NEVER commit)
+*.rpf
+*.ttpf
+*.exe
+*.dll
+*.xvd
+*.bin
+*.pri
+*.xex
+*.gxt2
+*.ydr
+*.ytd
+*.yft
+*.ymap
+*.ytyp
+*.pso
+*.meta
+
+# Raw & organized captures and heavy generated outputs
+tools/data/raw_captures/**
+!tools/data/raw_captures/.gitkeep
+tools/data/organized_captures/**
+!tools/data/organized_captures/.gitkeep
+tools/data/output/**
+!tools/data/output/.gitkeep
+tools/community-sync/.cache/**
+tools/vendor/**
+web/public/tiles/**

@@ -1,0 +1,28 @@
+{
+  "name": "kalaga-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Kalaga — Enciclopédia Viva & Tracker 100% de Grand Theft Auto VI (PWA Mobile-First)",
+  "workspaces": [
+    "web",
+    "tools/vision-ui-mapper",
+    "tools/dump-extractor",
+    "tools/community-sync"
+  ],
+  "scripts": {
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test:coords": "npm run test:coords --workspace=web",
+    "vision:help": "npm run cli --workspace=tools/vision-ui-mapper -- --help",
+    "vision:run": "npm run cli --workspace=tools/vision-ui-mapper --",
+    "dump:verify": "npm run cli --workspace=tools/dump-extractor -- verify",
+    "dump:enrich": "npm run cli --workspace=tools/dump-extractor -- enrich",
+    "sync:check": "npm run cli --workspace=tools/community-sync -- check"
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=10.0.0"
+  },
+  "dependencies": {
+    "kalaga-monorepo": "file:"
+  }
+}

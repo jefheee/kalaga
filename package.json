@@ -10,6 +10,7 @@
     "tools/community-sync"
   ],
   "scripts": {
+    "dev": "npm run dev --workspace=web",
     "typecheck": "npm run typecheck --workspaces --if-present",
     "test:coords": "npm run test:coords --workspace=web",
     "vision:help": "npm run cli --workspace=tools/vision-ui-mapper -- --help",

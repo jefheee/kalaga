@@ -17,17 +17,18 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Kalaga — Enciclopédia Viva & Tracker 100% GTA VI',
+  title: 'Kalaga — Enciclopédia & Tracker 100% GTA VI',
   description:
-    'Enciclopédia Viva, Mapa Interativo de Leonida e Tracker 100% Mobile-First para Grand Theft Auto VI.',
+    'Mapa interativo de Leonida, guia sem spoilers e tracker 100% mobile-first para Grand Theft Auto VI.',
   manifest: '/manifest.webmanifest',
 };
 
 export const viewport: Viewport = {
-  themeColor: '#0E0D11',
+  themeColor: '#110E17',
   colorScheme: 'dark',
   width: 'device-width',
   initialScale: 1,
+  viewportFit: 'cover',
 };
 
 export default function RootLayout({

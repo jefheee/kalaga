@@ -73,6 +73,7 @@ export async function runStructuredGeminiInteraction<T>(params: {
   input: Array<
     | { type: 'text'; text: string }
     | { type: 'image'; data: string; mime_type: string }
+    | { type: 'audio'; data: string; mime_type: string }
   >;
   schema: Record<string, unknown>;
   parse: (raw: unknown) => T;

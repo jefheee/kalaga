@@ -288,7 +288,7 @@ export function VisionSyncDialog({ openRef }: VisionSyncDialogProps) {
               id="vision-sync-title"
               className="font-display text-2xl font-bold tracking-wide uppercase"
             >
-              Sincronizar Foto do PS5 / Xbox (OCR)
+              Capturar Tela do Jogo (OCR)
             </h1>
             <p className="mt-1 text-sm text-[var(--text-secondary)]">
               Envie uma foto da tela de Estatísticas, Jason e Lucia, Gangues ou Coleções. A imagem é compactada no navegador antes do envio.
@@ -311,7 +311,7 @@ export function VisionSyncDialog({ openRef }: VisionSyncDialogProps) {
             ) : (
               <Camera className="h-5 w-5 text-[#F45B69]" />
             )}
-            <span>{busy ? 'Analisando captura...' : 'Selecionar ou fotografar tela do console'}</span>
+            <span>{busy ? 'Analisando captura...' : 'Selecionar ou fotografar tela do jogo (Console / PC)'}</span>
             <Upload className="h-4 w-4 text-[var(--text-muted)]" />
             <input
               type="file"

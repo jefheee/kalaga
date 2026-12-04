@@ -2,41 +2,55 @@
 
 :root {
   color-scheme: dark;
-  --bg-canvas: #0E0D11;
-  --bg-surface: #16151B;
-  --bg-elevated: #1F1D26;
-  --bg-hover: #272430;
-  --border-hairline: #2C2936;
-  --border-strong: #3E3A4D;
-  --text-primary: #F4F3F7;
-  --text-secondary: #A6A3B0;
-  --text-muted: #706D7A;
-  --accent-coral: #F45B69;
-  --accent-coral-hover: #FF6E7B;
+  --bg-canvas: #110E17;
+  --bg-surface: #181422;
+  --bg-elevated: #221C2F;
+  --bg-hover: #2C243D;
+  --border-hairline: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --text-primary: #F7F5FA;
+  --text-secondary: #B4ADC4;
+  --text-muted: #7C748F;
+  --accent-coral: #EE5D88;
+  --accent-coral-hover: #F5769B;
   --status-amber: #F59E0B;
   --status-emerald: #22C55E;
   --status-sky: #38BDF8;
-  accent-color: #F45B69;
-  scrollbar-color: #3E3A4D #16151B;
+  accent-color: #EE5D88;
+  scrollbar-color: #3B3152 #181422;
 }
 
 @supports not (scrollbar-color: auto) {
   ::-webkit-scrollbar {
-    width: 10px;
-    height: 10px;
+    width: 8px;
+    height: 8px;
   }
   ::-webkit-scrollbar-thumb {
-    background: #3E3A4D;
+    background: #3B3152;
     border-radius: 9999px;
   }
   ::-webkit-scrollbar-track {
-    background: #16151B;
+    background: #181422;
   }
 }
 
-html,
-body {
+html {
+  overflow-x: clip;
+  max-width: 100vw;
   background-color: var(--bg-canvas);
+}
+
+body {
+  overflow-x: clip;
+  max-width: 100vw;
+  min-height: 100dvh;
+  background-color: var(--bg-canvas);
+  background-image: radial-gradient(
+    ellipse 85% 40% at 50% 0%,
+    rgba(130, 64, 152, 0.18),
+    transparent 70%
+  );
+  background-attachment: fixed;
   color: var(--text-primary);
   font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
   -webkit-font-smoothing: antialiased;
@@ -56,15 +70,17 @@ dialog:modal {
   background-color: var(--bg-surface);
   color: var(--text-primary);
   border: 1px solid var(--border-strong);
-  border-radius: 0.75rem;
+  border-radius: 0.875rem;
   padding: 0;
-  max-width: min(92vw, 38rem);
+  max-width: min(94vw, 36rem);
   width: 100%;
   margin: auto;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
 }
 
 dialog::backdrop {
-  background: rgba(8, 7, 11, 0.78);
+  background: rgba(9, 7, 14, 0.8);
+  backdrop-filter: blur(4px);
   overflow: hidden;
   overscroll-behavior: contain;
 }

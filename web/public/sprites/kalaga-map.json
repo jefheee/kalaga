@@ -1,0 +1,366 @@
+{
+  "cat_animal": {
+    "x": 0,
+    "y": 0,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_armored": {
+    "x": 34,
+    "y": 0,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_bank": {
+    "x": 68,
+    "y": 0,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_basketball": {
+    "x": 102,
+    "y": 0,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_bounty": {
+    "x": 136,
+    "y": 0,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_bret": {
+    "x": 170,
+    "y": 0,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_cards": {
+    "x": 204,
+    "y": 0,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_challenge": {
+    "x": 238,
+    "y": 0,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_cheat": {
+    "x": 0,
+    "y": 34,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_club": {
+    "x": 34,
+    "y": 34,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_contact": {
+    "x": 68,
+    "y": 34,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_convenience": {
+    "x": 102,
+    "y": 34,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_drone": {
+    "x": 136,
+    "y": 34,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_event": {
+    "x": 170,
+    "y": 34,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_faction": {
+    "x": 204,
+    "y": 34,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_fence": {
+    "x": 238,
+    "y": 34,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_fish": {
+    "x": 0,
+    "y": 68,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_fitness": {
+    "x": 34,
+    "y": 68,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_flamingo": {
+    "x": 68,
+    "y": 68,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_food": {
+    "x": 102,
+    "y": 68,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_gang": {
+    "x": 136,
+    "y": 68,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_gear": {
+    "x": 170,
+    "y": 68,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_kenton": {
+    "x": 204,
+    "y": 68,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_landmark": {
+    "x": 238,
+    "y": 68,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_maritime": {
+    "x": 0,
+    "y": 102,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_meditation": {
+    "x": 34,
+    "y": 102,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_mission": {
+    "x": 68,
+    "y": 102,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_notable_race": {
+    "x": 102,
+    "y": 102,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_payday": {
+    "x": 136,
+    "y": 102,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_pin": {
+    "x": 170,
+    "y": 102,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_property": {
+    "x": 204,
+    "y": 102,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_race": {
+    "x": 238,
+    "y": 102,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_race_challenge": {
+    "x": 0,
+    "y": 136,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_range": {
+    "x": 34,
+    "y": 136,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_range_medal": {
+    "x": 68,
+    "y": 136,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_range_unlocked": {
+    "x": 102,
+    "y": 136,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_safe": {
+    "x": 136,
+    "y": 136,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_safehouse": {
+    "x": 170,
+    "y": 136,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_smash": {
+    "x": 204,
+    "y": 136,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_store": {
+    "x": 238,
+    "y": 136,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_stunt": {
+    "x": 0,
+    "y": 170,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_stunt_jump": {
+    "x": 34,
+    "y": 170,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_style": {
+    "x": 68,
+    "y": 170,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_styles": {
+    "x": 102,
+    "y": 170,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_submerged": {
+    "x": 136,
+    "y": 170,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_vehicle": {
+    "x": 170,
+    "y": 170,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_vehicle_distinct": {
+    "x": 204,
+    "y": 170,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_waink": {
+    "x": 238,
+    "y": 170,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_waink_poi": {
+    "x": 0,
+    "y": 204,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_weapon": {
+    "x": 34,
+    "y": 204,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_weapon_variant": {
+    "x": 68,
+    "y": 204,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  },
+  "cat_wreck": {
+    "x": 102,
+    "y": 204,
+    "width": 32,
+    "height": 32,
+    "pixelRatio": 1
+  }
+}

@@ -1,63 +1,98 @@
-export type AssetMode = 'private_dump' | 'vector_svg';
+import assetManifest from './data/asset-manifest.json';
+
+export type AssetMode = 'supabase_webp' | 'private_dump' | 'vector_svg';
+
+export interface AssetManifestData {
+  version: string;
+  generatedAt: string;
+  bucket: string;
+  baseUrl: string;
+  counts: Record<string, number>;
+  protagonists: Record<string, string>;
+  progressCards: Record<string, string>;
+  icons: Record<string, string>;
+  entities: Record<string, string>;
+}
+
+export const ASSET_MANIFEST: AssetManifestData = assetManifest as AssetManifestData;
+
+/**
+ * Base path for the compiled MapLibre GL JS sprite sheet (1x and @2x).
+ */
+export const MAP_SPRITE_BASE_PATH = '/sprites/kalaga-map';
 
 export function getAssetMode(): AssetMode {
-  return process.env.NEXT_PUBLIC_ASSET_MODE === 'private_dump'
-    ? 'private_dump'
-    : 'vector_svg';
+  const configured = process.env.NEXT_PUBLIC_ASSET_MODE;
+  if (configured === 'vector_svg') return 'vector_svg';
+  if (configured === 'private_dump') return 'private_dump';
+  return 'supabase_webp';
 }
 
 export interface ResolvedAsset {
   mode: AssetMode;
   iconKey: string;
   src: string;
+  isOfficialDump: boolean;
 }
 
 /**
- * Maps abstract Kalaga catalog icon_key -> extracted TTPF PNG filename
- * when NEXT_PUBLIC_ASSET_MODE=private_dump is enabled locally.
- */
-const PRIVATE_DUMP_ICON_MAP: Record<string, string> = {
-  cat_mission: 'ui_mission.png',
-  cat_gang: 'ui_gang.png',
-  cat_range: 'ui_shooting_range.png',
-  cat_drone: 'ui_drone.png',
-  cat_submerged: 'ui_underwater.png',
-  cat_bank: 'ui_bank.png',
-  cat_bret: 'ui_contact.png',
-  cat_safe: 'ui_safe.png',
-  cat_payday: 'ui_payday.png',
-  cat_smash: 'ui_robbery.png',
-  cat_waink: 'ui_waink.png',
-  cat_basketball: 'ui_basketball.png',
-  cat_flamingo: 'ui_flamingo.png',
-  cat_weapon: 'ui_weapon.png',
-  cat_stunt: 'ui_stunt.png',
-  cat_race: 'ui_race.png',
-  cat_vehicle: 'ui_vehicle.png',
-  cat_store: 'ui_store.png',
-  cat_animal: 'ui_animal.png',
-  cat_cards: 'ui_cards.png',
-  cat_meditation: 'ui_meditation.png',
-};
-
-/**
  * Decouples every catalog icon_key from its visual delivery source so
- * the app runs identically with clean vector SVGs or locally extracted dump sprites.
+ * the app uses official WebP assets hosted on Supabase Storage (`game-assets`)
+ * with deterministic fallback to local SVG icons.
  */
 export function resolveIconAsset(iconKey: string): ResolvedAsset {
   const sanitizedKey = iconKey.replace(/[^a-zA-Z0-9_-]/g, '');
   const mode = getAssetMode();
-  if (mode === 'private_dump') {
-    const file = PRIVATE_DUMP_ICON_MAP[sanitizedKey] ?? `${sanitizedKey}.png`;
-    return {
-      mode,
-      iconKey: sanitizedKey,
-      src: `/assets/dump/${file}`,
-    };
+
+  if (mode === 'supabase_webp' || mode === 'private_dump') {
+    const officialUrl = ASSET_MANIFEST.icons[sanitizedKey];
+    if (officialUrl) {
+      return {
+        mode,
+        iconKey: sanitizedKey,
+        src: officialUrl,
+        isOfficialDump: true,
+      };
+    }
   }
+
   return {
-    mode,
+    mode: 'vector_svg',
     iconKey: sanitizedKey,
     src: `/assets/svg/${sanitizedKey}.svg`,
+    isOfficialDump: false,
   };
+}
+
+/**
+ * Resolves the official WebP artwork URL for any of the 12 Progress Cards.
+ */
+export function resolveProgressCardAsset(cardSlug: string): string | null {
+  return ASSET_MANIFEST.progressCards[cardSlug] ?? null;
+}
+
+/**
+ * Resolves the official WebP portrait URL for Jason or Lucia.
+ */
+export function resolveProtagonistPortrait(protagonist: 'jason' | 'lucia'): string | null {
+  return ASSET_MANIFEST.protagonists[protagonist] ?? null;
+}
+
+/**
+ * Resolves an official WebP thumbnail/portrait/card URL for an entity slug or texture key.
+ */
+export function resolveEntityAsset(slugOrKey: string): string | null {
+  const normalized = slugOrKey
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '_')
+    .replace(/^_+|_+$/g, '');
+
+  return (
+    ASSET_MANIFEST.entities[normalized] ??
+    ASSET_MANIFEST.entities[`contact_${normalized}`] ??
+    ASSET_MANIFEST.entities[`equipment_${normalized}`] ??
+    ASSET_MANIFEST.entities[`weapon_${normalized}`] ??
+    ASSET_MANIFEST.entities[`weaponspec_${normalized}`] ??
+    null
+  );
 }

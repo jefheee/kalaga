@@ -1,23 +1,23 @@
 {
-  "version": "v2026-12-04T04-34-01",
-  "generated_at": "2026-12-04T04:34:09.986Z",
-  "entity_count": 19865,
-  "pin_count": 19836,
+  "version": "v2026-12-04T07-29-21",
+  "generated_at": "2026-12-04T07:29:28.912Z",
+  "entity_count": 13382,
+  "pin_count": 13355,
   "files": {
     "core-catalog.json": {
       "path": "/snapshots/core-catalog.json",
-      "sha256": "6e1d2392afb3d80d13aecd86c9050c9bb010b0bee96c4821ccac037674edb97b",
-      "bytes": 13638077
+      "sha256": "b8a03c5a41dda8bc7cb56199ddf2c6ba2ae00648a0fd6f1b08b0e115e608cfcd",
+      "bytes": 9839986
     },
     "map-pins.json": {
       "path": "/snapshots/map-pins.json",
-      "sha256": "45b12bab35e81853d22b125d87f2dd1af6101ed719fe51dc87b5adcb719e316e",
-      "bytes": 7824860
+      "sha256": "a736d19c3b61845f8370d74f47e0bcd56264e1877e18d519c240222afc860de3",
+      "bytes": 5300660
     },
     "pt-br-strings.json": {
       "path": "/snapshots/pt-br-strings.json",
-      "sha256": "1c5cb40476f551f86ed83d046e6ec3b4a461cccd7779fdd7cbcbaf5ae8fa9d14",
-      "bytes": 2126626
+      "sha256": "2c164ec7a7a0c46e708edf781b943e1a8bf8a847ae98d31501b23a259991f2f3",
+      "bytes": 1543377
     }
   }
 }

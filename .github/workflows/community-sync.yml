@@ -1,4 +1,5 @@
 name: Kalaga Community Sync
+# Scheduled & manual community sync workflow
 
 on:
   schedule:
